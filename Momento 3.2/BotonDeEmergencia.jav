@@ -1,6 +1,4 @@
-/**
- * Botón de emergencia que detiene el ascensor.
- */
+// Botón de emergencia que detiene el ascensor.//
 public class BotonEmergencia extends Boton {
 
     public BotonEmergencia() {
@@ -10,6 +8,6 @@ public class BotonEmergencia extends Boton {
     @Override
     public void presionar() {
         super.presionar();
-        System.out.println("🚨 EMERGENCIA ACTIVADA");
+        System.out.println(" EMERGENCIA ACTIVADA");
     }
 }

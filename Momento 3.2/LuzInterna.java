@@ -1,3 +1,4 @@
+// luz interna del ascensor que se enciende al abrir las puertas.//
 public class LuzInterna {
 
     private boolean encendida = false;
@@ -5,14 +6,14 @@ public class LuzInterna {
     public void encender() {
         if (!encendida) {
             encendida = true;
-            System.out.println("💡 Luz interna ENCENDIDA.");
+            System.out.println(" Luz interna ENCENDIDA.");
         }
     }
 
     public void apagar() {
         if (encendida) {
             encendida = false;
-            System.out.println("💡 Luz interna APAGADA.");
+            System.out.println(" Luz interna APAGADA.");
         }
     }
 
