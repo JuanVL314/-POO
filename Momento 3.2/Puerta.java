@@ -8,14 +8,14 @@ public class Puerta {
     public void abrir() {
         if (!abierta) {
             abierta = true;
-            System.out.println("🚪 Puertas ABIERTAS");
+            System.out.println(" Puertas ABIERTAS");
         }
     }
 
     public void cerrar() {
         if (abierta) {
             abierta = false;
-            System.out.println("🚪 Puertas CERRADAS");
+            System.out.println(" Puertas CERRADAS");
         }
     }
 

@@ -1,7 +1,5 @@
 
-/**
- * Interfaz simple para probar el ascensor según el análisis del PDF.
- */
+// Interfaz simple para probar el ascensor según el análisis del PDF.//
 import java.util.Scanner;
 
 public class Main {
@@ -27,7 +25,7 @@ public class Main {
             int op = sc.nextInt();
 
             if (op == 0) {
-                System.out.println("👋 Saliendo del sistema...");
+                System.out.println(" Saliendo del sistema...");
                 break;
             }
 
@@ -38,22 +36,23 @@ public class Main {
                     int pisoLlamada = sc.nextInt();
 
                     if (pisoLlamada < 1 || pisoLlamada > 10) {
-                        System.out.println("❌ Error: Piso inválido.");
+                        System.out.println(" Error: Piso inválido.");
                         continue;
                     }
 
                     if (asc.isEmergenciaActiva()) {
-                        System.out.println("🚨 El ascensor está en EMERGENCIA. No responde llamadas.");
+                        System.out.println(" El ascensor está en EMERGENCIA. No responde llamadas.");
                         continue;
                     }
 
                     boolean bloqueado1 = (pisoLlamada == pisoBloqueado);
                     asc.atenderLlamada(pisoLlamada, bloqueado1);
 
-                    if (bloqueado1) continue;
+                    if (bloqueado1)
+                        continue;
 
                     if (asc.isEmergenciaActiva()) {
-                        System.out.println("🚨 El ascensor está en EMERGENCIA. Nadie puede entrar.");
+                        System.out.println("El ascensor está en EMERGENCIA. Nadie puede entrar.");
                         continue;
                     }
 
@@ -68,7 +67,7 @@ public class Main {
                     int destino = sc.nextInt();
 
                     if (destino < 1 || destino > 10) {
-                        System.out.println("❌ Piso inválido.");
+                        System.out.println("Piso inválido.");
                         asc.getLuz().apagar();
                         asc.getPuerta().abrir();
                         continue;
@@ -93,7 +92,9 @@ public class Main {
                 case 3:
                     asc.desactivarEmergencia();
                     break;
+
             }
+
         }
     }
 }

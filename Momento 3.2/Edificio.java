@@ -1,7 +1,5 @@
 
-/**
- * Contiene los pisos y el ascensor.
- */
+//ontiene los pisos y el ascensor. //
 import java.util.Random;
 
 public class Edificio {
@@ -23,8 +21,7 @@ public class Edificio {
 
         pisos[pisoFueraServicio].setFueraDeServicio(true);
 
-        System.out.println("🚫 Piso " + pisoFueraServicio +
-                           " ha sido seleccionado ALEATORIAMENTE como FUERA DE SERVICIO.");
+        System.out.println("Piso " + pisoFueraServicio + " ha sido seleccionado ALEATORIAMENTE como FUERA DE SERVICIO.");
     }
 
     public Piso getPiso(int n) {

@@ -1,8 +1,5 @@
-/**
- * Representa el ascensor según lo descrito en los PDFs.
- * Tiene puertas, botones internos, botón de emergencia,
- * capacidad máxima, movimiento entre pisos, etc.
- */
+// Representa el ascensor según lo descrito en los PDFs.Tiene puertas, botones internos, botón de emergencia,  capacidad máxima, movimiento entre pisos, etc.
+ //
 public class Ascensor {
 
     private int pisoActual;
@@ -35,7 +32,7 @@ public class Ascensor {
         emergenciaActiva = true;
         botonEmergencia.presionar();
         puerta.abrir();
-        System.out.println("🚨 El ascensor ha sido detenido por emergencia.");
+        System.out.println(" El ascensor ha sido detenido por emergencia.");
     }
 
     public void desactivarEmergencia() {
@@ -48,21 +45,21 @@ public class Ascensor {
     public void atenderLlamada(int piso, boolean fueraServicio) {
 
         if (fueraServicio) {
-            System.out.println("❌ No se puede atender. El piso " + piso + " está FUERA DE SERVICIO.");
+            System.out.println(" No se puede atender. El piso " + piso + " está FUERA DE SERVICIO.");
             return;
         }
 
         if (!validar(piso)) {
-            System.out.println("❌ Ese piso no existe.");
+            System.out.println(" Ese piso no existe.");
             return;
         }
 
         if (emergenciaActiva) {
-            System.out.println("🚨 No responde llamadas por EMERGENCIA.");
+            System.out.println(" No responde llamadas por EMERGENCIA.");
             return;
         }
 
-        System.out.println("📣 Llamada desde piso " + piso);
+        System.out.println(" Llamada desde piso " + piso);
         moverA(piso);
         puerta.abrir();
     }
@@ -70,19 +67,19 @@ public class Ascensor {
     public void irAPiso(int destino, boolean fueraServicio) {
 
         if (fueraServicio) {
-            System.out.println("❌ No se puede ir al piso " + destino + " porque está FUERA DE SERVICIO.");
+            System.out.println(" No se puede ir al piso " + destino + " porque está FUERA DE SERVICIO.");
             puerta.abrir();
             return;
         }
 
         if (!validar(destino)) {
-            System.out.println("❌ Piso inválido.");
+            System.out.println("Piso inválido.");
             puerta.abrir();
             return;
         }
 
         if (emergenciaActiva) {
-            System.out.println("🚨 No se mueve por EMERGENCIA.");
+            System.out.println(" No se mueve por EMERGENCIA.");
             return;
         }
 
@@ -116,7 +113,7 @@ public class Ascensor {
             }
         }
 
-        System.out.println("🔔 Ding! Llegó al piso " + pisoActual);
+        System.out.println("Ding! Llegó al piso " + pisoActual);
     }
 
     private void esperar() {
